@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="[sofimota.github.io/Portfolio/](https://sofimota.github.io/Portfolio/)">
+  <a href="https://sofimota.github.io/Portfolio/">
     <img src="https://img.shields.io/badge/🌐_Portfólio-Acesse_Aqui-f0589c?style=for-the-badge" alt="Portfólio" />
   </a>
   <a href="https://www.linkedin.com/in/sofia-mota-436360379">
