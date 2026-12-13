@@ -5,7 +5,8 @@
 </p>
 
 <p align="center">
-  <a href="https://sofimota.github.io/seu-portfolio/">
+  <a href="[https://sofimota.github.io/seu-portfolio/](https://sofimota.github.io/Portfolio/
+)">
     <img src="https://img.shields.io/badge/🌐_Portfólio-Acesse_Aqui-f0589c?style=for-the-badge" alt="Portfólio" />
   </a>
   <a href="https://www.linkedin.com/in/sofia-mota-436360379">
@@ -47,13 +48,13 @@ Bem-vindo(a) ao meu GitHub! Sou estudante de **Ciência e Tecnologia na Universi
 
 | Projeto / Tópico | Descrição | Tecnologias | Link |
 | :--- | :--- | :--- | :---: |
-| **Portfólio Pessoal** | Site pessoal responsivo com seções de apresentação, galeria de projetos e acesso a certificados. | `HTML5` `CSS3` | [Acessar](https://sofimota.github.io/seu-portfolio/) |
-| **Formulário Trilhas Inova** | Interface de formulário de inscrição desenvolvida como desafio prático do programa Trilhas. | `HTML5` `CSS3` | [Repositório](https://github.com/sofimota) |
+| **Portfólio Pessoal** | Site pessoal responsivo com seções de apresentação, galeria de projetos e acesso a certificados. | `HTML5` `CSS3` | [Acessar]([https://sofimota.github.io/seu-portfolio/)](https://github.com/sofimota/Portfolio) |
+| **Formulário Trilhas Inova** | Interface de formulário de inscrição desenvolvida como desafio prático do programa Trilhas. | `HTML5` `CSS3` | [Repositório]([https://github.com/sofimota](https://github.com/sofimota/Formulario-Inscricao)) |
 
 ---
 
 ### 📫 Onde me encontrar
 
-- 🌐 **Portfólio:** [sofimota.github.io/seu-portfolio](https://sofimota.github.io/seu-portfolio/)
+- 🌐 **Portfólio:** [sofimota.github.io/seu-portfolio]([https://sofimota.github.io/seu-portfolio/](https://sofimota.github.io/Portfolio/))
 - 💼 **LinkedIn:** [linkedin.com/in/sofia-mota-436360379](https://www.linkedin.com/in/sofia-mota-436360379)
 - 🐙 **GitHub:** [github.com/sofimota](https://github.com/sofimota)
