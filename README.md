@@ -5,8 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="[https://sofimota.github.io/seu-portfolio/](https://sofimota.github.io/Portfolio/
-)">
+  <a href="[sofimota.github.io/Portfolio/](https://sofimota.github.io/Portfolio/)">
     <img src="https://img.shields.io/badge/🌐_Portfólio-Acesse_Aqui-f0589c?style=for-the-badge" alt="Portfólio" />
   </a>
   <a href="https://www.linkedin.com/in/sofia-mota-436360379">
@@ -21,7 +20,7 @@
 Bem-vindo(a) ao meu GitHub! Sou estudante de **Ciência e Tecnologia na Universidade Federal do Maranhão (UFMA)**, com objetivo de me graduar em **Engenharia de Transportes**, e atualmente aprimoro minhas habilidades em desenvolvimento de software através do programa **Trilhas**.
 
 - 🎓 **Formação:** Bacharelado Interdisciplinar em Ciência e Tecnologia — UFMA
-- 🐍 **Programação & Lógica:** Desenvolvimento em **Python**, lógica de programação, estruturas de dados (como pilhas e matrizes) e manipulação de strings
+- 🐍 **Programação & Lógica:** Desenvolvimento em **Python**, lógica de programação, estruturas de dados e manipulação de strings
 - 🌐 **Desenvolvimento Web:** Criação de páginas e interfaces com **HTML5** e **CSS3**, além de versionamento com **Git** e **GitHub Desktop**
 - 📍 **Localização:** São Luís, Maranhão — Brasil
 
