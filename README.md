@@ -56,4 +56,3 @@ Bem-vindo(a) ao meu GitHub! Sou estudante de **Ciência e Tecnologia na Universi
 
 - 🌐 **Portfólio:** [sofimota.github.io/Portfolio/](https://sofimota.github.io/Portfolio/)
 - 💼 **LinkedIn:** [linkedin.com/in/sofia-mota-436360379](https://www.linkedin.com/in/sofia-mota-436360379)
-- 🐙 **GitHub:** [github.com/sofimota](https://github.com/sofimota)
